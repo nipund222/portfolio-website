@@ -16,16 +16,17 @@ body {
 .navbar {
   position: fixed;
   width: 100%;
-  background: rgba(20, 20, 20, 0.9);
+  background: rgba(10, 10, 10, 0.9);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 60px;
+  padding: 15px 50px;
   z-index: 100;
+  border-bottom: 1px solid rgba(0, 188, 212, 0.3);
 }
 
 .logo {
-  font-size: 1.5em;
+  font-size: 1.6em;
   font-weight: 600;
 }
 
@@ -36,7 +37,7 @@ body {
 .navbar ul {
   list-style: none;
   display: flex;
-  gap: 20px;
+  gap: 25px;
 }
 
 .navbar ul li a {
@@ -51,28 +52,36 @@ body {
 
 .section {
   min-height: 100vh;
-  padding: 100px 60px;
+  padding: 120px 60px;
+  text-align: center;
+}
+
+.home {
+  background: linear-gradient(145deg, #000 0%, #111 100%);
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
 }
 
-.home {
-  background: linear-gradient(135deg, #000, #111);
-  text-align: center;
+.home-content {
+  max-width: 700px;
 }
 
-.home h2 span {
+.glow {
   color: #00bcd4;
+  text-shadow: 0 0 10px #00bcd4;
+}
+
+.glow-btn {
+  box-shadow: 0 0 10px #00bcd4, 0 0 40px #00bcd4 inset;
 }
 
 .btn {
   background: #00bcd4;
   color: #fff;
-  padding: 10px 20px;
+  padding: 10px 25px;
+  margin: 15px;
   border: none;
-  margin-top: 20px;
   border-radius: 25px;
   text-decoration: none;
   display: inline-block;
@@ -80,7 +89,7 @@ body {
 }
 
 .btn:hover {
-  background: #008c9e;
+  transform: scale(1.1);
 }
 
 .btn.secondary {
@@ -88,11 +97,18 @@ body {
   border: 1px solid #00bcd4;
 }
 
+.typing-text {
+  color: #fff;
+  font-size: 1.2em;
+  margin-top: 10px;
+  height: 30px;
+}
+
 .skills-list {
   display: flex;
-  gap: 15px;
   flex-wrap: wrap;
   justify-content: center;
+  gap: 15px;
 }
 
 .skill {
@@ -102,29 +118,34 @@ body {
   border: 1px solid #00bcd4;
 }
 
+.glow-border:hover {
+  box-shadow: 0 0 15px #00bcd4;
+}
+
 .project-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
+  gap: 25px;
 }
 
 .project-card {
   background: #111;
-  padding: 20px;
+  padding: 25px;
   border-radius: 10px;
   border: 1px solid #00bcd4;
-  text-align: center;
-  transition: transform 0.3s;
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .project-card:hover {
-  transform: scale(1.05);
+  transform: translateY(-10px);
+  box-shadow: 0 0 15px #00bcd4;
 }
 
 .contact form {
   display: flex;
   flex-direction: column;
   width: 300px;
+  margin: 0 auto;
   gap: 10px;
 }
 
@@ -133,6 +154,8 @@ body {
   border-radius: 5px;
   border: none;
   outline: none;
+  background: #1a1a1a;
+  color: #fff;
 }
 
 .contact button {
@@ -143,4 +166,5 @@ footer {
   text-align: center;
   padding: 20px;
   background: #111;
+  border-top: 1px solid rgba(0, 188, 212, 0.2);
 }
